@@ -8,6 +8,7 @@ with open("README.md", "r") as f:
 setup(
     name="binigogeo",
     version="0.0.5",
+    license="MIT",
     description="2D and 3D geometry in Python.",
     long_description=long_description,
     long_description_content_type="text/markdown",
